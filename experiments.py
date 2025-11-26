@@ -25,8 +25,7 @@ def csv_to_pydict(currint_file):
         for row in csv_reader:
             row=Soldier(row['soder_nomber'],row['first_name'],row['last_name'],row['gender'], row['city'], row['distance'], False, None)
             soldier_list.append(row)
-    # for soldier in soldier_list:
-        # print(soldier)
+    
     return [row.__dict__ for row in soldier_list]#אני המרתי כאן מרשימה של אובייקטים בחזרה לרשימה של מילונים בשביל שאוכל לעבוד איתם אתה יכול לראות אותם בתור אובייקטים אם רק תקפיא את ההחזרה ותפעיל את הלולאה וההדפסה הקפואים
     
 # def organize_by_distance():
